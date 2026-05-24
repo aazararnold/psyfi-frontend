@@ -1,0 +1,73 @@
+name: PsyFi
+description: "A CBT-based therapy assistant app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Camera & Audio
+  camera: ^0.10.5
+  record: ^6.2.0
+  just_audio: ^0.9.36
+  just_audio_web: ^0.4.16
+
+  # Networking
+  web_socket_channel: ^2.4.0
+  http: ^1.2.0
+  http_parser: ^4.0.2
+  dio: ^5.4.0
+
+  # Firebase
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_messaging: ^15.0.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Local Storage
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^9.0.0
+
+  # UI
+  cupertino_icons: ^1.0.8
+  flutter_chat_ui: ^1.6.12
+  fl_chart: ^0.68.0
+  lottie: ^3.1.0
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  connectivity_plus: ^6.0.3
+  url_launcher: ^6.2.6
+  cross_file: ^0.3.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/doctor.png
+    - assets/animations/
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: fonts/Poppins-Regular.ttf
+        - asset: fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: fonts/Poppins-Bold.ttf
+          weight: 700
